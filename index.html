@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Kochbuch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' blob: data:;font-src blob:;connect-src 'self';manifest-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kochbuch"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#3a1f10">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="symbol-180.png"><link rel="icon" href="symbol-192.png">
+<style id="tor-css">
+:root{color-scheme:light}*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{background:#867d73;color:#f8f3e8;font:400 18px/1.45 Georgia,"Times New Roman",serif}
+#tor{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:calc(24px + env(safe-area-inset-top)) 28px calc(24px + env(safe-area-inset-bottom))}
+#tor>img{width:104px;height:104px;border-radius:24px;box-shadow:0 5px 16px #0005}
+#tor form,#tor .weg{display:flex;flex-direction:column;gap:14px;width:100%;max-width:330px}
+#tor input{font:400 19px/1.2 ui-monospace,Menlo,monospace;text-align:center;padding:14px 12px;border:0;border-radius:12px;background:#f8f3e8;color:#3b362f;width:100%;min-width:0}
+#tor button{font:inherit;min-height:50px;border:0;border-radius:12px;background:#be986c;color:#2f2318;cursor:pointer}
+#tor button:disabled{opacity:.6}
+#tor button.leise{background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+#tor :focus-visible{outline:3px solid #f8f3e8;outline-offset:3px}#tor input:focus-visible{outline-color:#be986c}
+#tor p,#tor ol{margin:0}#tor ol{text-align:left;padding-left:1.4em;display:grid;gap:8px}#mel{min-height:1.45em}
+</style></head><body>
+<main id="tor" hidden><img src="symbol-192.png" alt="">
+<div class="weg" id="weg" hidden><p>So kommt die App auf dein iPhone:</p><ol><li>Tippe unten auf die drei Punkte und dann auf „Teilen“ (oder direkt auf das Quadrat mit dem Pfeil).</li><li>Wähle „Zum Home-Bildschirm“. Steht dort „Als Web-App öffnen“, lass es eingeschaltet.</li><li>Öffne das neue Symbol und gib dort einmal dein Passwort ein.</li></ol><button class="leise" id="hier" type="button">Lieber hier im Browser öffnen</button></div>
+<form id="f" hidden><input type="text" name="username" value="Kochbuch" autocomplete="username" hidden><label for="pw">Passwort</label><input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" required><button id="auf">Öffnen</button></form>
+<p id="mel" role="status"></p></main>
+<script src="start.js"></script></body></html>
