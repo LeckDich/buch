@@ -1,4 +1,4 @@
-const V='kochbuch-35c9b4dc8fed',D=["./", "app.webmanifest", "buch.bin", "start.js", "symbol-180.png", "symbol-192.png", "symbol-512.png"];
+const V='kochbuch-230bcc72f749',D=["./", "app.webmanifest", "buch.bin", "start.js", "symbol-180.png", "symbol-192.png", "symbol-512.png"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(D.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('kochbuch-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
